@@ -3,17 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PureGrid</title>
-<meta name="description" content="PureGrid - Android apps developer.">
-<style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;text-align:center}
-h1{font-size:2.5rem;margin:0 0 .5rem}p{color:#94a3b8;margin:0}
-</style>
+<title>PureGrid - Android Apps</title>
+<meta name="description" content="PureGrid builds simple, useful Android apps. Browse our apps and read our privacy policies.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header><div class="wrap">
+<a class="brand" href="index.html"><span class="logo">PG</span>PureGrid</a>
+<nav><a href="#apps">Apps</a><a href="legal.html">Legal</a><a href="https://play.google.com/store/apps/details?id=com.ps.gamepadremote.controller" rel="noopener">Google Play</a></nav>
+</div></header>
 <main>
-<h1>PureGrid</h1>
-<p>Android apps, built with care.</p>
+<section class="hero"><div class="wrap">
+<h1>Simple, useful Android apps</h1>
+<p>PureGrid builds clean, fast utilities for everyday use on your phone.</p>
+<a class="btn" href="#apps">Browse our apps</a>
+<a class="btn alt" href="mailto:EMAIL_PLACEHOLDER?subject=PureGrid%20Contact">Contact us</a>
+</div></section>
+<section class="apps" id="apps"><div class="wrap">
+<h2>Our apps</h2>
+<div class="grid">
+<!-- To add an app: copy this whole <article> block, change the text/links, and create <folder>/privacy.html -->
+<article class="card">
+<div class="top"><img src="gamepad_remote/icon.png" alt="Gamepad Remote Controller icon" width="64" height="64"><div><h3>Gamepad Remote Controller</h3><span class="badge">Live</span></div></div>
+<p>Turn your phone into a wireless gamepad remote controller.</p>
+<div class="links"><a href="https://play.google.com/store/apps/details?id=com.ps.gamepadremote.controller" rel="noopener">View on Google Play</a><a href="gamepad_remote/privacy.html">Privacy Policy</a></div>
+</article>
+</div>
+</div></section>
 </main>
+<footer><div class="wrap">
+<div><a href="legal.html">Legal &amp; privacy</a><a href="terms.html">Terms of Service</a><a href="mailto:EMAIL_PLACEHOLDER">Support</a></div>
+<div>&copy; 2026 PureGrid. Google Play and the Google Play logo are trademarks of Google LLC.</div>
+</div></footer>
 </body>
 </html>
